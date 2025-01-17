@@ -23,8 +23,13 @@ Copy/move the Plugins folder to the root of your Unreal project folder
 Open your Unreal project anytime you want
 
 Unreal Editor top left toolbar > Edit > Plugins
+
 Plugin window > Project
 
 You should see the BLUI plugin. If not, you installed it in the wrong place. Go back to step 3
 
+Check the box on the left for BLUI Plugin until it turns blue
+
 ![image](https://github.com/user-attachments/assets/a64755f2-fd44-4ff1-bfbf-c040f171e292)
+
+Restart the Unreal Editor as instructed
