@@ -1,1 +1,2 @@
 Welcome to the BLUI-Unreal wiki!
+![BLUI-logo](https://cloud.githubusercontent.com/assets/1334174/5969395/201a1202-a7f1-11e4-98a4-12bc6793f830.png)
