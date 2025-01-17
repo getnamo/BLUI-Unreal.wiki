@@ -6,7 +6,9 @@ Download the BLUI-vX.X.X-UEX.X.7z from the [release](https://github.com/getnamo/
 
 Use any tool to unzip the zip file you just downloaded.
 
-You should see the following: Plugins/BLUI-Unreal
+You should see the following: 
+>Plugins
+>>BLUI-Unreal
 
 ![image](https://github.com/user-attachments/assets/46f93304-c106-4791-99dc-e207165bb990)
 
