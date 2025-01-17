@@ -12,3 +12,7 @@ You should see the following: Plugins/BLUI-Unreal
 
 **Install the plugin**
 
+Copy/move the Plugins folder to the root of your Unreal project folder
+
+![image](https://github.com/user-attachments/assets/481fa80d-6957-4e6d-99fb-a8915cfeee07)
+
