@@ -1,6 +1,6 @@
 **1 Download**
 
-Download the zip from the [release](https://github.com/getnamo/BLUI-Unreal/releases)
+Download the BLUI-vX.X.X-UEX.X.7z from the [release](https://github.com/getnamo/BLUI-Unreal/releases)
 
 **2 Unzip**
 
