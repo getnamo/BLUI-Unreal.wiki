@@ -14,7 +14,6 @@ You should see the following: Plugins/BLUI-Unreal
 
 Copy/move the Plugins folder to the root of your Unreal project folder
 
-即使这可能没有影响 但我们建议你最好在项目关闭的情况下做it
-
 ![image](https://github.com/user-attachments/assets/481fa80d-6957-4e6d-99fb-a8915cfeee07)
 
+Even though this may not have an impact, we recommend that you do it with the project closed.
