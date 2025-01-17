@@ -1,1 +1,1 @@
-Download the zip from the release
+Download the zip from the [release](https://github.com/getnamo/BLUI-Unreal/releases)
